@@ -368,7 +368,7 @@
 "Settings.Studies.Title.v148" = "Povoliť štúdie funkcií";
 
 /* This is the footer text for the setting that toggles the Summarize feature under the Summarize settings section. */
-"Settings.Summarize.FooterTitle.v142" = "Poskytuje prístup k súhrnným stránkam.";
+"Settings.Summarize.FooterTitle.v142" = "Poskytuje prístup k vytváraniu súhrnov stránok.";
 
 /* This is the footer text for the gestures features under the Summarize settings section. */
 "Settings.Summarize.GesturesSection.FooterTitle.v142" = "Potraste zariadením zo strany na stranu, aby ste zhrnuli stránku.";
@@ -457,6 +457,12 @@
 /* Text displayed on the locations screen when the app loads a list of locations for the user to pick from. “Locations” here means the locations of VPN servers the user can connect to. */
 "VPN.LocationPicker.FindingLocationsText.v160" = "Vyhľadávajú sa lokality…";
 
+/* Subtitle text shown on the VPN location picker screen when the app fails to load a list of locations. Suggests the user try loading the list of locations again soon. “Locations” here means the locations of VPN servers the user can connect to. */
+"VPN.LocationPicker.NoLocationsSubtitle.v162" = "Skúste to znova o pár minút.";
+
+/* Title shown on the VPN location picker screen when the app fails to load a list of locations. “Locations” here means the locations of VPN servers the user can connect to. */
+"VPN.LocationPicker.NoLocationsTitle.v162" = "Lokality sa nepodarilo načítať";
+
 /* Option in the VPN server location list. Choosing it lets the app pick the server with the fastest connection. */
 "VPN.LocationPicker.RecommendedMainText.v160" = "Odporúčané";
 
@@ -473,7 +479,7 @@
 "VPN.Settings.DataLimit.AccessibilityValue.v161" = "Použili ste %1$@ z %2$@ gigabajtov. Limit sa obnoví prvý deň každého mesiaca.";
 
 /* Footer below the Data Limit section on the VPN settings screen. Explains when the user's free VPN data resets. %1$@ is the monthly limit in gigabytes (for example, 5.0). “GB” stands for gigabytes. */
-"VPN.Settings.DataLimitResetFooter.v160" = "Obnoví sa na %1$@ GB v prvý deň každý mesiac";
+"VPN.Settings.DataLimitResetFooter.v160" = "Obnoví sa na %1$@ GB v prvý deň každého mesiaca";
 
 /* Title of the section on the VPN settings screen that shows how much of the user's free monthly VPN data they have used. */
 "VPN.Settings.DataLimitTitle.v160" = "Dátový limit";

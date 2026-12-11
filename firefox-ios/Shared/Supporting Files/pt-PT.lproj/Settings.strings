@@ -23,7 +23,7 @@
 "Addresses.Settings.UseSavedAddressFromKeyboard.v124" = "Utilizar endereço guardado";
 
 /* Accessibility label for the add button in autofill settings screen. Pressing this button presents a modal that allows users to add a card by entering the credit card information. */
-"CreditCard.Settings.AddCard.AccessibilityLabel.v121" = "Adicionar Cartão";
+"CreditCard.Settings.AddCard.AccessibilityLabel.v121" = "Adicionar cartão";
 
 /* Description label for when there are no credit cards shown in credit card list in autofill settings screen. */
 "CreditCard.Settings.EmptyListDescription.v112" = "Guarde, com segurança, as informações do seu cartão para finalizar a sua próxima compra mais rapidamente.";
@@ -269,7 +269,7 @@
 "Settings.Notifications.TurnOnNotificationsTitle.v112" = "Ativar as notificações";
 
 /* Show Firefox Browser Privacy Notice page from the Privacy section in the settings. See https://www.mozilla.org/privacy/firefox/ */
-"Settings.PrivacyNotice.Title.v137" = "Informação de privacidade.";
+"Settings.PrivacyNotice.Title.v137" = "Informação de privacidade";
 
 /* Title for a link that explains what Mozilla means by Rollouts */
 "Settings.Rollouts.Link.v148" = "Saber mais";
@@ -456,6 +456,12 @@
 
 /* Text displayed on the locations screen when the app loads a list of locations for the user to pick from. “Locations” here means the locations of VPN servers the user can connect to. */
 "VPN.LocationPicker.FindingLocationsText.v160" = "A Procurar Localizações…";
+
+/* Subtitle text shown on the VPN location picker screen when the app fails to load a list of locations. Suggests the user try loading the list of locations again soon. “Locations” here means the locations of VPN servers the user can connect to. */
+"VPN.LocationPicker.NoLocationsSubtitle.v162" = "Tente novamente dentro de alguns minutos.";
+
+/* Title shown on the VPN location picker screen when the app fails to load a list of locations. “Locations” here means the locations of VPN servers the user can connect to. */
+"VPN.LocationPicker.NoLocationsTitle.v162" = "Não foi Possível Carregar as Localizações";
 
 /* Option in the VPN server location list. Choosing it lets the app pick the server with the fastest connection. */
 "VPN.LocationPicker.RecommendedMainText.v160" = "Recomendado";

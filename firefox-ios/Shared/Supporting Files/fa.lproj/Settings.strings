@@ -167,7 +167,7 @@
 "Settings.Appearance.Zoom.ZoomLevelTitle.v140" = "بزرگ‌نمایی سطح";
 
 /* In the settings menu, in the General section, this is the title for Autofills & Passwords customization section. */
-"Settings.AutofillAndPassword.Title.v137" = "پرکردن‌های خودکار & گذرواژه‌ها";
+"Settings.AutofillAndPassword.Title.v137" = "پرکردن‌های خودکار و گذرواژه‌ها";
 
 /* Label used as an item in Settings screen. When touched, it will take user to credit card settings page to that will allows to add or modify saved credit cards to allow for autofill in a webpage. */
 "Settings.AutofillCreditCard.Title.v122" = "پرداخت Methods";
@@ -456,6 +456,12 @@
 
 /* Text displayed on the locations screen when the app loads a list of locations for the user to pick from. “Locations” here means the locations of VPN servers the user can connect to. */
 "VPN.LocationPicker.FindingLocationsText.v160" = "در حال یافتن موقعیت‌ها…";
+
+/* Subtitle text shown on the VPN location picker screen when the app fails to load a list of locations. Suggests the user try loading the list of locations again soon. “Locations” here means the locations of VPN servers the user can connect to. */
+"VPN.LocationPicker.NoLocationsSubtitle.v162" = "چند دقیقهٔ دیگر دوباره تلاش کنید.";
+
+/* Title shown on the VPN location picker screen when the app fails to load a list of locations. “Locations” here means the locations of VPN servers the user can connect to. */
+"VPN.LocationPicker.NoLocationsTitle.v162" = "بارگذاری موقعیت‌ها ممکن نشد";
 
 /* Option in the VPN server location list. Choosing it lets the app pick the server with the fastest connection. */
 "VPN.LocationPicker.RecommendedMainText.v160" = "پیشنهادی";

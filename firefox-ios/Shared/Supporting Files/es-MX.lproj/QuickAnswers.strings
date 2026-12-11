@@ -8,13 +8,22 @@
 "QuickAnswers.ContentView.AboutYourPrivacy.v158" = "Acerca de tu privacidad";
 
 /* Loading label shown in the Quick Answers view while an answer is being fetched. */
-"QuickAnswers.ContentView.Answering.v158" = "Respondiendo…";
+"QuickAnswers.ContentView.Answering.v158" = "Formulando respuesta…";
+
+/* Button shown below a Quick Answers result that the user taps to ask a follow-up question about the answer. */
+"QuickAnswers.ContentView.FollowUpButton.v160" = "Hacer pregunta relacionada";
 
 /* Footer text displayed below the Quick Answers result. %@ is the name of the AI model providing the answer, for example Liner or Exa. */
 "QuickAnswers.ContentView.Footer.v158" = "Impulsado por %@ · Las respuestas pueden contener errores.";
 
 /* Placeholder text shown in the Quick Answers view while the microphone is active and waiting for the user to speak. */
 "QuickAnswers.ContentView.Listening.v158" = "Escuchando, pregunta lo que quieras…";
+
+/* Placeholder text shown in the Quick Answers view while the microphone is active and waiting for the user to ask a follow-up question about the previous answer. */
+"QuickAnswers.ContentView.ListeningFollowUp.v160" = "Escuchando, dime qué más quieres saber…";
+
+/* Button shown below a Quick Answers result that the user taps to ask a new, unrelated question. */
+"QuickAnswers.ContentView.NewQuestionButton.v161" = "Hacer una nueva pregunta";
 
 /* Placeholder text shown in the Quick Answers view before the user starts speaking. */
 "QuickAnswers.ContentView.Placeholder.v158" = "Pregunta lo que quieras…";
@@ -23,7 +32,7 @@
 "QuickAnswers.ContentView.ResultHeader.v160" = "RESPUESTA RÁPIDA";
 
 /* Loading label shown in the Quick Answers view while the feature searches for sources to construct an answer. */
-"QuickAnswers.ContentView.SearchingSources.v158" = "Buscando fuentes…";
+"QuickAnswers.ContentView.SearchingSources.v158" = "Recopilando fuentes…";
 
 /* Header label for the sources section shown below a Quick Answers result. */
 "QuickAnswers.ContentView.Sources.v158" = "Fuentes";
