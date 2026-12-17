@@ -9,6 +9,10 @@ on:
         description: 'Branch used as target for automation'
         required: true
         default: 'main'
+permissions:
+  contents: write
+  pull-requests: write
+
 jobs:
   update-steps:
     runs-on: ubuntu-latest
@@ -94,6 +98,7 @@ jobs:
       - name: Report to Slack
         id: slack
         uses: slackapi/slack-github-action@485a9d42d3a73031f12ec201c457e2162c45d02d # v2.0.0
+        continue-on-error: true
         with:
           payload-file-path: "./test-fixtures/ci/slack-notification-payload-update-bitrise-steps.json"
           payload-templated: true

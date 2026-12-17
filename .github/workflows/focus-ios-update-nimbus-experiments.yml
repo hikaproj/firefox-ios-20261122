@@ -5,9 +5,11 @@
 name: "Focus Update Nimbus Experiments"
 
 on:
-  schedule:
-    - cron: '*/30 * * * *'
   workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
 
 jobs:
   update-nimbus-experiments:

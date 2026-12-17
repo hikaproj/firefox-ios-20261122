@@ -7,9 +7,6 @@ on:
         required: false
         type: string
         default: "main"
-  schedule:
-    - cron: "0 22 * * 6"
-
 jobs:
   determine-locales:
     name: Determine lists of locales

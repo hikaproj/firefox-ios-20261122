@@ -15,11 +15,11 @@ on:
         - 'firefox-ios/Client/Assets/CC_Script/**'
 jobs:
   build:
-    runs-on: macos-13
+    runs-on: macos-15
     timeout-minutes: 40
     strategy:
       matrix:
-        python-version: [3.9]
+        python-version: ["3.12"]
         xcode: ["15.2"]
     continue-on-error: true
     steps:
@@ -35,7 +35,7 @@ jobs:
         - name: Install node
           uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
           with:
-           node-version: 18
+           node-version: 22
         - run: |
             echo "Install dependencies and run tests"
             npm i
@@ -55,6 +55,7 @@ jobs:
           if: '${{ !cancelled() && !github.event.pull_request.head.repo.fork }}'
           id: slack
           uses: slackapi/slack-github-action@485a9d42d3a73031f12ec201c457e2162c45d02d # v2.0.0
+          continue-on-error: true
           with:
             payload-file-path: "./test-fixtures/ci/slack-notification-payload-generic.json"
             payload-templated: true

@@ -3,13 +3,14 @@ name: Fetch Remote Settings
 # Remote settings are updated every Tuesday and Thursday
 
 on:
-  schedule:
-    - cron: '0 0 * * 2' # Every Tuesday at midnight
-    - cron: '0 0 * * 4' # Every Thursday at midnight
   workflow_dispatch: # Allows manual triggering of the workflow
 
 env:
     SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+
+permissions:
+  contents: write
+  pull-requests: write
 
 jobs:
   fetch-remote-settings:
@@ -66,6 +67,7 @@ jobs:
         if: '!cancelled()'
         id: slack
         uses: slackapi/slack-github-action@485a9d42d3a73031f12ec201c457e2162c45d02d # v2.0.0
+        continue-on-error: true
         env:
           ACTION_NAME: remote settings fetch
           JOB_STATUS: ${{ job.status == 'success' && ':white_check_mark:' || job.status == 'failure' && ':x:' }}

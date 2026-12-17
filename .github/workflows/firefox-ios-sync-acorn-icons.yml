@@ -2,8 +2,9 @@ name: Sync Icons from Acorn repo
 
 on: 
     workflow_dispatch:
-    schedule:
-      - cron: '0 12 * * SUN'
+permissions:
+  contents: write
+  pull-requests: write
 
 jobs:
     download_icons_if_needed:

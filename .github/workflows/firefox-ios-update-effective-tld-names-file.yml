@@ -1,20 +1,22 @@
 name: Create a PR if there are changes in effective_tld_names file
 on:
-  schedule:
-    - cron: '0 6 1,15 * *'
   workflow_dispatch:
     inputs:
       branchName:
         description: 'Branch used as target for automation'
         required: true
         default: 'main'
+permissions:
+  contents: write
+  pull-requests: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
     strategy:
       max-parallel: 4
       matrix:
-        python-version: [3.10.16]
+        python-version: ["3.12"]
     steps:
     - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       with:
